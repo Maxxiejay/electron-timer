@@ -1,0 +1,12 @@
+{
+  "savedCountdowns": [
+    {
+      "name": "5 Sec",
+      "hours": 0,
+      "minutes": 0,
+      "seconds": 5,
+      "totalSeconds": 5
+    }
+  ],
+  "theme": "dark"
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with theme toggle -->
+        <header class="header">
+            <h1>Countdown Timer</h1>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </header>
+
+        <!-- Timer Display -->
+        <div class="timer-section">
+            <div id="timerDisplay" class="timer-display">00:00:00</div>
+            <div class="timer-controls">
+                <button id="startBtn" class="btn btn-primary">Start</button>
+                <button id="pauseBtn" class="btn btn-secondary" disabled>Pause</button>
+                <button id="resetBtn" class="btn btn-danger">Reset</button>
+            </div>
+        </div>
+
+        <!-- Time Input Section -->
+        <div class="input-section">
+            <h3>Set Timer</h3>
+            <div class="time-inputs">
+                <div class="input-group">
+                    <label for="hours">Hours</label>
+                    <input type="number" id="hours" min="0" max="23" value="0" placeholder="0">
+                </div>
+                <div class="input-group">
+                    <label for="minutes">Minutes</label>
+                    <input type="number" id="minutes" min="0" max="59" value="0" placeholder="0">
+                </div>
+                <div class="input-group">
+                    <label for="seconds">Seconds</label>
+                    <input type="number" id="seconds" min="0" max="59" value="0" placeholder="0">
+                </div>
+            </div>
+            <button id="setTimerBtn" class="btn btn-primary">Set Timer</button>
+        </div>
+
+        <!-- Saved Countdowns Section -->
+        <div class="saved-section">
+            <h3>Saved Countdowns</h3>
+            <div id="savedCountdowns" class="saved-list">
+                <!-- Saved countdowns will be dynamically added here -->
+            </div>
+            <div class="save-controls">
+                <input type="text" id="saveName" placeholder="Enter name for this countdown" maxlength="30">
+                <button id="saveBtn" class="btn btn-success">Save Current</button>
+            </div>
+        </div>
+
+        <!-- Status Messages -->
+        <div id="statusMessage" class="status-message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

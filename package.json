@@ -1,0 +1,19 @@
+{
+  "name": "electron-timer",
+  "version": "1.0.0",
+  "description": "A modern countdown timer with save/load functionality and theme switching",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["timer", "countdown", "electron", "desktop"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^22.0.0",
+    "electron-builder": "^23.6.0"
+  }
+}
